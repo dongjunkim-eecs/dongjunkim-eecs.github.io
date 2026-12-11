@@ -1,18 +1,21 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <title>Dongjun Kim</title>
   <style>
     *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    html,body{overflow-x:hidden}
     body{background:#fff;color:#000;font-family:'Merriweather', serif;font-size:15px;line-height:1.6}
     .wrap{max-width:960px;margin:0 auto;padding:36px 60px 100px}
 
-    .topnav{display:flex;justify-content:flex-end;gap:48px;padding-bottom:20px;margin-bottom:64px;border-bottom:1px solid #ddd}
-    .topnav a{font-size:18px;font-family:Arial, sans-serif;font-weight:400;color:#000;text-decoration:none}
+    .topnav{position:relative;display:flex;justify-content:flex-end;gap:48px;padding-bottom:20px;margin-bottom:64px}
+    .topnav::after{content:"";position:absolute;bottom:0;left:50%;width:100vw;margin-left:-50vw;height:1px;background:#ddd}
+    .topnav a{font-size:18px;font-family:'Source Sans 3', sans-serif;font-weight:400;color:#000;text-decoration:none}
     .topnav a:hover{color:#555}
 
     /* HEADER */
@@ -21,18 +24,18 @@
     .avatar img{width:100%;height:100%;object-fit:cover}
     .avatar-text{font-size:11px;color:#aaa;text-align:center;line-height:2}
     .header-info{padding-top: 0;}
-    .header-name{font-size:36px;font-family:Arial, sans-serif;font-weight:700;margin-bottom:10px;margin-top:8px}
+    .header-name{font-size:36px;font-family:'Source Sans 3', sans-serif;font-weight:700;margin-bottom:10px;margin-top:8px}
     .header-role{font-size:15px;color:#555;margin-bottom:18px;line-height:1.7}
     .header-bio{font-size:15px;color:#333;line-height:1.75;margin-bottom:20px;max-width:720px}
     .header-bio a{color:#000;font-weight:700}
     .header-links{display:flex;gap:28px;flex-wrap:wrap}
     .header-links a{font-size:14px;color:#000;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:6px}
     .header-links a:hover{color:#555}
+    .header-links a i{font-size:16px}
 
     /* SECTIONS */
     .section{margin-bottom:72px}
-    .section-title{font-size:16px;font-family: Arial, sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0em;margin-bottom:28px}
-    .section.news-section { max-height: 190px; overflow-y: auto; }
+    .section-title{font-size:16px;font-family:'Source Sans 3', sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0em;margin-bottom:28px}
     
     /* NEWS */
     .news-item{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:10px 0;font-size:14px}
@@ -87,6 +90,7 @@
 <div class="wrap">
 
   <nav class="topnav">
+    <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
@@ -109,16 +113,16 @@
         My research interests are <u>Efficient Edge AI</u>, <u>Hardware-aware Machine Learning</u>.
       </div>
       <div class="header-links">
-        <a href="mailto:dongjun.kim.eecs@gmail.com">Email</a>
-        <a href="https://github.com/dongjunkim-eecs" target="_blank">GitHub</a>
-        <a href="CV.pdf" target="_blank">CV</a>
-        <a href="https://scholar.google.com/citations?user=SrBNiVwAAAAJ&hl=en&authuser=2" target="_blank">Google Scholar</a>
+        <a href="mailto:dongjun.kim.eecs@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+        <a href="https://github.com/dongjunkim-eecs" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="CV.pdf" target="_blank"><i class="fa-solid fa-file-lines"></i> CV</a>
+        <a href="https://scholar.google.com/citations?user=SrBNiVwAAAAJ&hl=en&authuser=2" target="_blank"><i class="fa-brands fa-google-scholar"></i> Google Scholar</a>
       </div>
     </div>
   </div>
 
   <!-- NEWS -->
-  <div class="section">
+  <div class="section" id="news">
     <div class="section-title">News</div>
 
     <div class="news-scroll">
@@ -234,5 +238,3 @@
 </div>
 </body>
 </html>
-
-</body></html>
